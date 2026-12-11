@@ -52,14 +52,14 @@
 
     <nav class="mobile-menu-links">
       <a href="home.html#services"><span class="mm-num">01</span>Services</a>
-      <a href="index.html"><span class="mm-num">02</span>Work</a>
+      <a href="index.html" class="is-active" aria-current="page"><span class="mm-num">02</span>Work</a>
       <a href="home.html#about"><span class="mm-num">03</span>About</a>
       <a href="home.html#contact"><span class="mm-num">04</span>Contact</a>
     </nav>
 
     <div class="mobile-menu-footer">
       <p class="mm-label">Working Globally</p>
-      <p class="mm-email">info@dinadoesit.com</p>
+      <a href="mailto:info@dinadoesit.com" class="mm-email">info@dinadoesit.com</a>
       <a href="home.html#contact" class="btn-cta mm-cta">Let's talk <i class="fa-solid fa-arrow-right icon-arrow"></i></a>
     </div>
   </div>
@@ -68,8 +68,8 @@
   <main>
     <section class="hero">
       <p class="eyebrow">// ARCHIVE</p>
-      <h1 class="hero-title">All <span class="grad">projects.</span></h1>
-      <p class="hero-sub">Every case study in one place - branding, websites, UI/UX, software and marketing.</p>
+      <h1 class="hero-title"><span class="hero-all">All</span> <span class="grad">projects.</span></h1>
+      <p class="hero-sub">Every project in one place - branding, websites, UI/UX, software and marketing.</p>
 
       <!-- ===== FILTERS ===== -->
       <div class="filters" role="tablist" aria-label="Filter projects by category">
@@ -86,77 +86,211 @@
     <!-- ===== PROJECT GRID ===== -->
     <section class="grid" id="projectGrid">
 
-      <a href="#" class="card" data-categories="website software ui-ux">
-        <div class="card-media media-synapto">
-          <img src="assets/synapto.png" alt="Synapto payments platform shown on laptop and phone" loading="lazy">
+      <div class="card card--featured" data-categories="software website ui-ux">
+        <div class="card-media">
+          <img src="assets/lumix-book.png" alt="Lumix Book booking system website" loading="lazy">
         </div>
         <div class="card-body">
-          <div class="card-text">
-            <div class="card-tags"><span class="tag-chip">Booking System</span><span class="tag-chip">Website</span><span class="tag-chip">User-Client Admin Panel</span></div>
-            <h3 class="card-title">Synapto</h3>
-            <p class="card-desc">Synapto is an embedded payments platform that helps businesses streamline payment processing, automate payouts, and unlock new revenue opportunities through modern financial technology.</p>
+          <p class="card-tags">SaaS <span class="tag-sep">&middot;</span> Booking System <span class="tag-sep">&middot;</span> Website <span class="tag-sep">&middot;</span> UI/UX</p>
+          <h3 class="card-title">Lumix Book</h3>
+          <div class="card-foot">
+            <p class="card-desc">Lumix Book is a booking system for businesses - an elegant way to schedule meetings &amp; appointments 24/7. Our own product, built from scratch.</p>
           </div>
-          <span class="card-arrow" aria-hidden="true">↗</span>
+        </div>
+      </div>
+
+      <a href="project.html" class="card" data-categories="software website ui-ux">
+        <div class="card-media">
+          <img src="assets/synapto.png" alt="Synapto Pay payments platform shown on laptop and phone" loading="lazy">
+        </div>
+        <div class="card-body">
+          <p class="card-tags">Booking System <span class="tag-sep">&middot;</span> Website <span class="tag-sep">&middot;</span> User-Client Admin Panel <span class="tag-sep">&middot;</span> APIs Connections <span class="tag-sep">&middot;</span> Phone App - Full New UX/UI</p>
+          <h3 class="card-title">Synapto Pay</h3>
+          <div class="card-foot">
+            <p class="card-desc">Synapto Pay is a payment platform that helps businesses streamline payment processing, automate payouts, and unlock new revenue opportunities through modern financial technology.</p>
+            <svg class="card-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
         </div>
       </a>
 
-      <a href="#" class="card" data-categories="website branding graphic-design social-media">
-        <div class="card-media media-maw">
+      <div class="card" data-categories="branding graphic-design social-media">
+        <div class="card-media">
           <img src="assets/maw.png" alt="MAW Wellness water purification website on laptop" loading="lazy">
         </div>
         <div class="card-body">
-          <div class="card-text">
-            <div class="card-tags"><span class="tag-chip">Shopify</span><span class="tag-chip">CRM</span><span class="tag-chip">Rebranding</span><span class="tag-chip">Graphic Design</span><span class="tag-chip">Social Media</span></div>
-            <h3 class="card-title">MAW Wellness</h3>
-            <p class="card-desc">MAW Wellness provides advanced water purification and wellness solutions, helping homes and businesses enjoy cleaner, healthier, and better-tasting water.</p>
+          <p class="card-tags">Shopify <span class="tag-sep">&middot;</span> CRM <span class="tag-sep">&middot;</span> Rebranding <span class="tag-sep">&middot;</span> Graphic Design <span class="tag-sep">&middot;</span> Social Media <span class="tag-sep">&middot;</span> Operations</p>
+          <h3 class="card-title">MAW Wellness</h3>
+          <div class="card-foot">
+            <p class="card-desc">MAW Wellness provides advanced water purification, systems and wellness solutions, helping homes and businesses enjoy cleaner, healthier, and better-tasting water.</p>
           </div>
-          <span class="card-arrow" aria-hidden="true">↗</span>
         </div>
-      </a>
+      </div>
 
-      <a href="#" class="card" data-categories="branding graphic-design social-media ui-ux website">
-        <div class="card-media media-ikaika">
+      <div class="card" data-categories="branding graphic-design social-media ui-ux website">
+        <div class="card-media">
           <img src="assets/ikaika.png" alt="Ikaika Sports coming soon page on phone" loading="lazy">
         </div>
         <div class="card-body">
-          <div class="card-text">
-            <div class="card-tags"><span class="tag-chip">Rebranding</span><span class="tag-chip">Graphic Design</span><span class="tag-chip">Social Media</span><span class="tag-chip">UI/UX</span><span class="tag-chip">Website in progress</span></div>
-            <h3 class="card-title">Ikaika Sports</h3>
-            <p class="card-desc">Ikaika Sports is an athlete management agency specializing in talent development, professional representation, and career growth for elite track and field athletes.</p>
+          <p class="card-tags">Rebranding <span class="tag-sep">&middot;</span> Graphic Design <span class="tag-sep">&middot;</span> Social Media <span class="tag-sep">&middot;</span> UI/UX <span class="tag-sep">&middot;</span> Website in progress</p>
+          <h3 class="card-title">Ikaika Sports</h3>
+          <div class="card-foot">
+            <p class="card-desc">Ikaika Sports is a track and field athlete management agency specializing in talent development, professional representation, and career growth for elite athletes.</p>
           </div>
-          <span class="card-arrow" aria-hidden="true">↗</span>
         </div>
-      </a>
+      </div>
 
-      <a href="#" class="card" data-categories="branding website software">
-        <div class="card-media media-lieb">
+      <div class="card" data-categories="branding website software">
+        <div class="card-media">
           <img src="assets/lieb.png" alt="Lieb Friseur hair salon website on laptop" loading="lazy">
         </div>
         <div class="card-body">
-          <div class="card-text">
-            <div class="card-tags"><span class="tag-chip">Full Rebranding</span><span class="tag-chip">Website</span><span class="tag-chip">Business Cards</span><span class="tag-chip">Booking Software</span></div>
-            <h3 class="card-title">Lieb</h3>
-            <p class="card-desc">Lieb Friseur is a premium hair salon specializing in modern haircuts, professional coloring, extensions, and personalized styling tailored to every client.</p>
+          <p class="card-tags">Full Rebranding <span class="tag-sep">&middot;</span> Website <span class="tag-sep">&middot;</span> Business Cards <span class="tag-sep">&middot;</span> Booking Software</p>
+          <h3 class="card-title">Lieb</h3>
+          <div class="card-foot">
+            <p class="card-desc">Lieb Friseur is a premium hair salon specializing in modern haircuts, professional coloring, and personalized styling tailored to every client.</p>
           </div>
-          <span class="card-arrow" aria-hidden="true">↗</span>
+        </div>
+      </div>
+
+      <a href="pro-eat-sushi.html" class="card" data-categories="graphic-design website social-media">
+        <div class="card-media">
+          <img src="assets/pro-eat-sushi.png" alt="Pro Eat Sushi menu, website and mobile ordering app" loading="lazy">
+        </div>
+        <div class="card-body">
+          <p class="card-tags">Menu Design <span class="tag-sep">&middot;</span> Website <span class="tag-sep">&middot;</span> E-Commerce <span class="tag-sep">&middot;</span> Social Media <span class="tag-sep">&middot;</span> Digital Marketing</p>
+          <h3 class="card-title">Pro Eat Sushi</h3>
+          <div class="card-foot">
+            <p class="card-desc">Pro Eat Sushi is a premium sushi restaurant offering authentic Japanese cuisine, fresh ingredients, and a unique dining experience in Serbia.</p>
+            <svg class="card-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+      </a>
+
+      <a href="tinys-remodeling.html" class="card" data-categories="website branding graphic-design">
+        <div class="card-media">
+          <img src="assets/tinys-remodeling.png" alt="Tiny's Remodeling website shown on laptop" loading="lazy">
+        </div>
+        <div class="card-body">
+          <p class="card-tags">Web Design &amp; Development <span class="tag-sep">&middot;</span> Logo Design <span class="tag-sep">&middot;</span> Brand Identity</p>
+          <h3 class="card-title">Tiny's Remodeling</h3>
+          <div class="card-foot">
+            <p class="card-desc">Tiny's Remodeling is a US-based home remodeling company specializing in kitchen, bathroom, flooring, and full home renovations.</p>
+            <svg class="card-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+      </a>
+
+      <a href="2xl-beauty.html" class="card" data-categories="website social-media graphic-design">
+        <div class="card-media">
+          <img src="assets/2xl-beauty.png" alt="2XL Beauty salon website mockup" loading="lazy">
+        </div>
+        <div class="card-body">
+          <p class="card-tags">Website <span class="tag-sep">&middot;</span> Social Media <span class="tag-sep">&middot;</span> Google Ads <span class="tag-sep">&middot;</span> Promotional Materials <span class="tag-sep">&middot;</span> Billboard Video</p>
+          <h3 class="card-title">2XL Beauty</h3>
+          <div class="card-foot">
+            <p class="card-desc">2XL Beauty is a high-end hairdressing and cosmetics salon specializing in luxury treatments, advanced cosmetic therapies, and modern hair aesthetics.</p>
+            <svg class="card-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+      </a>
+
+      <a href="ana-uzelac.html" class="card" data-categories="website branding social-media">
+        <div class="card-media">
+          <img src="assets/aha.png" alt="ANA By Ana Uzelac e-commerce website and Instagram mockup" loading="lazy">
+        </div>
+        <div class="card-body">
+          <p class="card-tags">Website <span class="tag-sep">&middot;</span> E-Commerce <span class="tag-sep">&middot;</span> Brand Identity <span class="tag-sep">&middot;</span> Social Media</p>
+          <h3 class="card-title">ANA By Ana Uzelac</h3>
+          <div class="card-foot">
+            <p class="card-desc">ANA By Ana Uzelac is an exclusive high-end brand specializing in pure silk scarves, blending timeless artistic expressions with modern textile aesthetics.</p>
+            <svg class="card-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+      </a>
+
+      <a href="buffet-grill-tivoli.html" class="card" data-categories="branding graphic-design website ui-ux">
+        <div class="card-media">
+          <img src="assets/tivoli.png" alt="Buffet Grill Tivoli website, mobile version and printed menu" loading="lazy">
+        </div>
+        <div class="card-body">
+          <p class="card-tags">Logo Design <span class="tag-sep">&middot;</span> Website <span class="tag-sep">&middot;</span> Menu Design <span class="tag-sep">&middot;</span> Brand Identity</p>
+          <h3 class="card-title">Buffet Grill Tivoli</h3>
+          <div class="card-foot">
+            <p class="card-desc">Buffet Grill Tivoli is a beloved seaside restaurant in Crikvenica, Croatia, known for its grilled specialties and Mediterranean cuisine.</p>
+            <svg class="card-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+      </a>
+
+      <a href="lumen.html" class="card" data-categories="branding graphic-design website ui-ux">
+        <div class="card-media">
+          <img src="assets/lumen.png" alt="Lumen psychology counseling website and business cards" loading="lazy">
+        </div>
+        <div class="card-body">
+          <p class="card-tags">Logo Design <span class="tag-sep">&middot;</span> Website <span class="tag-sep">&middot;</span> Brand Identity <span class="tag-sep">&middot;</span> Visual Identity</p>
+          <h3 class="card-title">Lumen</h3>
+          <div class="card-foot">
+            <p class="card-desc">Lumen is an online psychology counseling practice offering individual and couples sessions, with a visual identity built on warmth, professionalism, and trust.</p>
+            <svg class="card-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+      </a>
+
+      <a href="paws-to-tail.html" class="card" data-categories="website ui-ux graphic-design">
+        <div class="card-media">
+          <img src="assets/paws-to-tail.png" alt="PawsToTail mobile website, digital booklets and printed flyers" loading="lazy">
+        </div>
+        <div class="card-body">
+          <p class="card-tags">Online Veterinary <span class="tag-sep">&middot;</span> Website <span class="tag-sep">&middot;</span> Pop-Up <span class="tag-sep">&middot;</span> Print Design</p>
+          <h3 class="card-title">PawsToTail</h3>
+          <div class="card-foot">
+            <p class="card-desc">PawsToTail is a US-based online veterinary service making pet healthcare accessible from anywhere.</p>
+            <svg class="card-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+      </a>
+
+      <a href="kgb-esports.html" class="card" data-categories="social-media graphic-design">
+        <div class="card-media">
+          <img src="assets/kgb-esports.png" alt="KGB e-sports Instagram profile mockup" loading="lazy">
+        </div>
+        <div class="card-body">
+          <p class="card-tags">Social Media <span class="tag-sep">&middot;</span> Sponsor Outreach <span class="tag-sep">&middot;</span> Memorandum Design</p>
+          <h3 class="card-title">KGB e-sports</h3>
+          <div class="card-foot">
+            <p class="card-desc">KGB e-sports is a legendary gaming center in Belgrade, Serbia, operating since 2003 - social media, sponsor communications and corporate memorandum.</p>
+            <svg class="card-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
         </div>
       </a>
 
     </section>
 
     <p class="empty-state" id="emptyState" hidden>No projects in this category yet.</p>
+
+    <div class="load-more-wrap" id="loadMoreWrap" hidden>
+      <button type="button" class="btn-pill-outline" id="loadMore">Load More <i class="fa-solid fa-arrow-right icon-arrow"></i></button>
+    </div>
   </main>
 
   <!-- ===== FOOTER ===== -->
   <footer class="site-footer">
-    <p>© 2026 Dina Does It. All rights reserved.</p>
-    <div class="social-links">
-      <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-      <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-      <a href="#" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+    <div class="footer-inner">
+      <p class="footer-copy">© 2026 Dina Does It. All rights reserved.</p>
+      <div class="legal-links">
+        <a href="#">Privacy Policy</a>
+        <span class="legal-sep" aria-hidden="true">·</span>
+        <a href="#">Terms &amp; Conditions</a>
+      </div>
+      <div class="social-links">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="mailto:info@dinadoesit.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+      </div>
     </div>
   </footer>
 
+  <script src="shared.js"></script>
   <script src="script.js"></script>
 </body>
 </html>

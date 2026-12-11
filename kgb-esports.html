@@ -52,14 +52,14 @@
 
     <nav class="mobile-menu-links">
       <a href="home.html#services"><span class="mm-num">01</span>Services</a>
-      <a href="index.html"><span class="mm-num">02</span>Work</a>
+      <a href="index.html" class="is-active" aria-current="page"><span class="mm-num">02</span>Work</a>
       <a href="home.html#about"><span class="mm-num">03</span>About</a>
       <a href="home.html#contact"><span class="mm-num">04</span>Contact</a>
     </nav>
 
     <div class="mobile-menu-footer">
       <p class="mm-label">Working Globally</p>
-      <p class="mm-email">info@dinadoesit.com</p>
+      <a href="mailto:info@dinadoesit.com" class="mm-email">info@dinadoesit.com</a>
       <a href="home.html#contact" class="btn-cta mm-cta">Let's talk <i class="fa-solid fa-arrow-right icon-arrow"></i></a>
     </div>
   </div>
@@ -141,15 +141,18 @@
 
     <!-- ===== MOCKUPS ===== -->
     <section class="case-mockups">
-      <div class="mockup-box">
-        <span>Instagram content &amp; reels</span>
-      </div>
-      <div class="mockup-box">
-        <span>TikTok gaming highlights</span>
-      </div>
-      <div class="mockup-box">
-        <span>Sponsor outreach emails</span>
-      </div>
+      <figure class="mockup-box">
+        <img src="assets/mockups/kgb-esports-1.jpg" alt="Instagram content & reels" loading="lazy">
+        <figcaption>Instagram content &amp; reels</figcaption>
+      </figure>
+      <figure class="mockup-box">
+        <img src="assets/mockups/kgb-esports-2.jpg" alt="TikTok gaming highlights" loading="lazy">
+        <figcaption>TikTok gaming highlights</figcaption>
+      </figure>
+      <figure class="mockup-box">
+        <img src="assets/mockups/kgb-esports-3.jpg" alt="Sponsor outreach emails" loading="lazy">
+        <figcaption>Sponsor outreach emails</figcaption>
+      </figure>
     </section>
 
     <!-- ===== KEEP EXPLORING ===== -->
@@ -161,11 +164,11 @@
 
       <div class="explore-grid">
         <a href="paws-to-tail.html" class="explore-card">
-          <img src="assets/paws-to-tail.png" alt="Paws2Tail" loading="lazy">
+          <img src="assets/paws-to-tail.png" alt="PawsToTail" loading="lazy">
           <div class="explore-overlay">
-            <p class="explore-meta">2026 &middot; Online Veterinary &middot; Website &middot; Pop-Up &middot; Print Design</p>
+            <p class="explore-meta">2023-2025 &middot; Online Veterinary &middot; Website &middot; Pop-Up &middot; Print Design</p>
             <div class="explore-bottom">
-              <h3>Paws2Tail</h3>
+              <h3>PawsToTail</h3>
               <i class="fa-solid fa-arrow-right icon-arrow"></i>
             </div>
           </div>
@@ -182,10 +185,10 @@
           </div>
         </a>
 
-        <a href="maw.html" class="explore-card">
+        <a href="index.html" class="explore-card">
           <img src="assets/maw.png" alt="MAW Wellness" loading="lazy">
           <div class="explore-overlay">
-            <p class="explore-meta">2021-2026 &middot; Shopify &middot; Branding &middot; Design</p>
+            <p class="explore-meta">2021-2026 &middot; Shopify &middot; CRM &middot; Rebranding &middot; Graphic Design &middot; Social Media &middot; Operations</p>
             <div class="explore-bottom">
               <h3>MAW Wellness</h3>
               <i class="fa-solid fa-arrow-right icon-arrow"></i>
@@ -199,14 +202,22 @@
 
   <!-- ===== FOOTER ===== -->
   <footer class="site-footer">
-    <p>© 2026 Dina Does It. All rights reserved.</p>
-    <div class="social-links">
-      <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-      <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-      <a href="#" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+    <div class="footer-inner">
+      <p class="footer-copy">© 2026 Dina Does It. All rights reserved.</p>
+      <div class="legal-links">
+        <a href="#">Privacy Policy</a>
+        <span class="legal-sep" aria-hidden="true">·</span>
+        <a href="#">Terms &amp; Conditions</a>
+      </div>
+      <div class="social-links">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="mailto:info@dinadoesit.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+      </div>
     </div>
   </footer>
 
+  <script src="shared.js"></script>
   <script src="project.js"></script>
 </body>
 </html>
