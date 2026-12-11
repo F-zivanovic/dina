@@ -52,7 +52,7 @@
 
     <nav class="mobile-menu-links">
       <a href="home.html#services"><span class="mm-num">01</span>Services</a>
-      <a href="index.html"><span class="mm-num">02</span>Work</a>
+      <a href="index.html" class="is-active" aria-current="page"><span class="mm-num">02</span>Work</a>
       <a href="home.html#about"><span class="mm-num">03</span>About</a>
       <a href="home.html#contact"><span class="mm-num">04</span>Contact</a>
     </nav>
@@ -142,15 +142,18 @@
 
     <!-- ===== MOCKUPS ===== -->
     <section class="case-mockups">
-      <div class="mockup-box">
-        <span>Custom logo design &amp; brand mark</span>
-      </div>
-      <div class="mockup-box">
-        <span>Responsive website design</span>
-      </div>
-      <div class="mockup-box">
-        <span>Full visual identity system</span>
-      </div>
+      <figure class="mockup-box">
+        <img src="assets/mockups/lumen-1.jpg" alt="Brand Book" loading="lazy">
+        <figcaption>Brand Book</figcaption>
+      </figure>
+      <figure class="mockup-box">
+        <img src="assets/mockups/lumen-2.jpg" alt="Custom Website - Designed & Developed" loading="lazy">
+        <figcaption>Custom Website &middot; Designed &amp; Developed</figcaption>
+      </figure>
+      <figure class="mockup-box">
+        <img src="assets/mockups/lumen-3.jpg" alt="Print & Marketing Materials" loading="lazy">
+        <figcaption>Print &amp; Marketing Materials</figcaption>
+      </figure>
     </section>
 
     <!-- ===== KEEP EXPLORING ===== -->
@@ -164,7 +167,7 @@
         <a href="project.html" class="explore-card">
           <img src="assets/synapto.png" alt="Synapto Pay" loading="lazy">
           <div class="explore-overlay">
-            <p class="explore-meta">2025-Present &middot; FinTech &middot; Dashboard &middot; Embedded Payments</p>
+            <p class="explore-meta">2025-Present &middot; Booking System &middot; Website &middot; User-Client Admin Panel &middot; APIs Connections &middot; Phone App - Full New UX/UI</p>
             <div class="explore-bottom">
               <h3>Synapto Pay</h3>
               <i class="fa-solid fa-arrow-right icon-arrow"></i>
@@ -186,7 +189,7 @@
         <a href="maw.html" class="explore-card">
           <img src="assets/maw.png" alt="MAW Wellness" loading="lazy">
           <div class="explore-overlay">
-            <p class="explore-meta">2021-2026 &middot; Shopify &middot; Branding &middot; Design</p>
+            <p class="explore-meta">2021-2026 &middot; Shopify &middot; CRM &middot; Rebranding &middot; Graphic Design &middot; Social Media &middot; Operations</p>
             <div class="explore-bottom">
               <h3>MAW Wellness</h3>
               <i class="fa-solid fa-arrow-right icon-arrow"></i>
@@ -200,14 +203,22 @@
 
   <!-- ===== FOOTER ===== -->
   <footer class="site-footer">
-    <p>© 2026 Dina Does It. All rights reserved.</p>
-    <div class="social-links">
-      <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-      <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-      <a href="#" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+    <div class="footer-inner">
+      <p class="footer-copy">© 2026 Dina Does It. All rights reserved.</p>
+      <div class="legal-links">
+        <a href="#">Privacy Policy</a>
+        <span class="legal-sep" aria-hidden="true">·</span>
+        <a href="#">Terms &amp; Conditions</a>
+      </div>
+      <div class="social-links">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="mailto:info@dinadoesit.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+      </div>
     </div>
   </footer>
 
+  <script src="shared.js"></script>
   <script src="project.js"></script>
 </body>
 </html>

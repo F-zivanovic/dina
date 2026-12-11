@@ -52,7 +52,7 @@
 
     <nav class="mobile-menu-links">
       <a href="home.html#services"><span class="mm-num">01</span>Services</a>
-      <a href="index.html"><span class="mm-num">02</span>Work</a>
+      <a href="index.html" class="is-active" aria-current="page"><span class="mm-num">02</span>Work</a>
       <a href="home.html#about"><span class="mm-num">03</span>About</a>
       <a href="home.html#contact"><span class="mm-num">04</span>Contact</a>
     </nav>
@@ -143,29 +143,32 @@
 
     <!-- ===== MOCKUPS ===== -->
     <section class="case-mockups">
-      <div class="mockup-box">
-        <span>Stationery &amp; business cards</span>
-      </div>
-      <div class="mockup-box">
-        <span>Branded work apparel</span>
-      </div>
-      <div class="mockup-box">
-        <span>Web Design &amp; Development</span>
-      </div>
+      <figure class="mockup-box">
+        <img src="assets/mockups/tinys-remodeling-1.jpg" alt="Stationery & business cards" loading="lazy">
+        <figcaption>Stationery &amp; business cards</figcaption>
+      </figure>
+      <figure class="mockup-box">
+        <img src="assets/mockups/tinys-remodeling-2.jpg" alt="Branded work apparel" loading="lazy">
+        <figcaption>Branded work apparel</figcaption>
+      </figure>
+      <figure class="mockup-box">
+        <img src="assets/mockups/tinys-remodeling-3.jpg" alt="Web Design & Development" loading="lazy">
+        <figcaption>Web Design &amp; Development</figcaption>
+      </figure>
     </section>
 
     <!-- ===== KEEP EXPLORING ===== -->
     <section class="explore">
       <div class="explore-head">
         <h2 class="explore-title">Keep <span class="grad-pink">exploring.</span></h2>
-        <a href="index.html" class="explore-all">All projects <i class="fa-solid fa-arrow-right icon-arrow"></i></a>
+        <a href="index.html" class="explore-all">More projects <i class="fa-solid fa-arrow-right icon-arrow"></i></a>
       </div>
 
       <div class="explore-grid">
-        <a href="synapto.html" class="explore-card">
+        <a href="project.html" class="explore-card">
           <img src="assets/synapto.png" alt="Synapto Pay" loading="lazy">
           <div class="explore-overlay">
-            <p class="explore-meta">2025 &middot; FinTech &middot; Dashboard &middot; Embedded Payments</p>
+            <p class="explore-meta">2025-Present &middot; Booking System &middot; Website &middot; User-Client Admin Panel &middot; APIs Connections &middot; Phone App - Full New UX/UI</p>
             <div class="explore-bottom">
               <h3>Synapto Pay</h3>
               <i class="fa-solid fa-arrow-right icon-arrow"></i>
@@ -176,7 +179,7 @@
         <a href="maw.html" class="explore-card">
           <img src="assets/maw.png" alt="MAW Wellness" loading="lazy">
           <div class="explore-overlay">
-            <p class="explore-meta">2021-Present &middot; Shopify &middot; Branding &middot; Design</p>
+            <p class="explore-meta">2021-2026 &middot; Shopify &middot; CRM &middot; Rebranding &middot; Graphic Design &middot; Social Media &middot; Operations</p>
             <div class="explore-bottom">
               <h3>MAW Wellness</h3>
               <i class="fa-solid fa-arrow-right icon-arrow"></i>
@@ -187,7 +190,7 @@
         <a href="ikaika.html" class="explore-card">
           <img src="assets/ikaika.png" alt="Ikaika Sports" loading="lazy">
           <div class="explore-overlay">
-            <p class="explore-meta">2026 &middot; Web Design &middot; E-Commerce &middot; UI/UX</p>
+            <p class="explore-meta">2026 &middot; Rebranding &middot; Graphic Design &middot; Social Media &middot; UI/UX &middot; Website in progress</p>
             <div class="explore-bottom">
               <h3>Ikaika Sports</h3>
               <i class="fa-solid fa-arrow-right icon-arrow"></i>
@@ -201,14 +204,22 @@
 
   <!-- ===== FOOTER ===== -->
   <footer class="site-footer">
-    <p>© 2026 Dina Does It. All rights reserved.</p>
-    <div class="social-links">
-      <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-      <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-      <a href="#" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+    <div class="footer-inner">
+      <p class="footer-copy">© 2026 Dina Does It. All rights reserved.</p>
+      <div class="legal-links">
+        <a href="#">Privacy Policy</a>
+        <span class="legal-sep" aria-hidden="true">·</span>
+        <a href="#">Terms &amp; Conditions</a>
+      </div>
+      <div class="social-links">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="mailto:info@dinadoesit.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+      </div>
     </div>
   </footer>
 
+  <script src="shared.js"></script>
   <script src="project.js"></script>
 </body>
 </html>
