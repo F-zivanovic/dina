@@ -29,3 +29,6 @@ Drop the 3 mockup images for each project here (png). Missing files show a plain
 - tinys-remodeling-1.png
 - tinys-remodeling-2.png
 - tinys-remodeling-3.png
+- lieb-friseur-1.jpg
+- lieb-friseur-2.jpg
+- lieb-friseur-3.jpg

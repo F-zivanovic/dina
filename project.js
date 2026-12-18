@@ -9,12 +9,13 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // ---- Scroll reveal ----
   window.DDI.initReveal(
-    ".meta-card, .tag-pill, .story-row, .stat-card, .mockup-box, .explore-head, .explore-card",
+    ".meta-card, .tag-pill, .story-row, .stat-card, .mockup-box, .case-web-media, .case-web-copy, .feature-list li, .explore-head, .explore-card",
     [
       ".case-meta-row .meta-card",
       ".case-tags .tag-pill",
       ".case-stats .stat-card",
       ".case-mockups .mockup-box",
+      ".feature-list li",
       ".explore-grid .explore-card",
     ]
   );
