@@ -48,8 +48,8 @@ img { max-width: 100%; display: block; }
   position: fixed;
   top: 0;
   left: 0;
-  width: 40px;
-  height: 40px;
+  width: 64px;
+  height: 64px;
   border-radius: 50%;
   background: radial-gradient(
     circle,
@@ -57,7 +57,7 @@ img { max-width: 100%; display: block; }
     rgba(219, 47, 178, 0.35) 55%,
     transparent 80%
   );
-  filter: blur(6px);
+  filter: blur(14px);
   mix-blend-mode: screen;
   pointer-events: none;
   transform: translate(-50%, -50%);
@@ -168,10 +168,12 @@ img { max-width: 100%; display: block; }
 .btn-cta { background: var(--white-lilac); color: var(--cinder); padding: 8px 20px; }
 .btn-cta:hover { transform: translateY(-1px); }
 
-.btn-primary { background: var(--sunset-orange); color: var(--cinder); padding: 16px 28px; }
+.btn-primary { background: var(--sunset-orange); color: var(--cinder); border: 1px solid var(--sunset-orange); padding: 0 29px; }
 .btn-primary:hover { transform: translateY(-2px); }
 
-.btn-secondary { border: 1px solid var(--border); color: var(--white-lilac); padding: 17px 29px; }
+.btn-secondary { border: 1px solid var(--border); color: var(--white-lilac); padding: 0 29px; }
+/* both hero/CTA buttons share one fixed height (matches the outlined button) */
+.btn-primary, .btn-secondary { box-sizing: border-box; height: 57px; justify-content: center; line-height: 1; }
 .btn-secondary:hover { border-color: rgba(255, 255, 255, 0.3); }
 
 .btn-pill-outline {
@@ -1056,7 +1058,7 @@ section { position: relative; max-width: 1280px; margin: 0 auto; padding: 128px 
   .hero { padding: 0 20px 60px; }
   .hero-ctas { flex-direction: column; }
   .hero-ctas .btn-primary,
-  .hero-ctas .btn-secondary { width: 100%; justify-content: center; }
+  .hero-ctas .btn-secondary { width: 100%; justify-content: center; height: 54px; }
   .hero-stats { justify-content: space-between; gap: 12px; }
   .stat-num { font-size: 28px; }
   .stat-label { font-size: 10px; letter-spacing: 1px; }
@@ -1104,6 +1106,6 @@ section { position: relative; max-width: 1280px; margin: 0 auto; padding: 128px 
   .cta-sub { font-size: 18px; max-width: 24ch; }
   .cta-ctas { flex-direction: column; align-items: center; gap: 12px; }
   .cta-ctas .btn-primary,
-  .cta-ctas .btn-secondary { justify-content: center; min-width: 180px; padding: 14px 28px; }
+  .cta-ctas .btn-secondary { justify-content: center; min-width: 180px; height: 52px; padding: 0 28px; }
   :root { --footer-gap: 80px; }
 }

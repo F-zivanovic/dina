@@ -81,8 +81,8 @@ a {
   position: fixed;
   top: 0;
   left: 0;
-  width: 40px;
-  height: 40px;
+  width: 64px;
+  height: 64px;
   border-radius: 50%;
   background: radial-gradient(
     circle,
@@ -90,7 +90,7 @@ a {
     rgba(219, 47, 178, 0.35) 55%,
     transparent 80%
   );
-  filter: blur(6px);
+  filter: blur(14px);
   mix-blend-mode: screen;
   pointer-events: none;
   transform: translate(-50%, -50%);

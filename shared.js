@@ -61,8 +61,8 @@
     });
 
     function tick() {
-      currentX += (targetX - currentX) * 0.35;
-      currentY += (targetY - currentY) * 0.35;
+      currentX += (targetX - currentX) * 0.6;
+      currentY += (targetY - currentY) * 0.6;
       glow.style.transform = `translate(${currentX}px, ${currentY}px) translate(-50%, -50%)`;
       requestAnimationFrame(tick);
     }
