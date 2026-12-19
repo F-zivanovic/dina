@@ -633,7 +633,7 @@ main {
 }
 
 .card--featured .card-tags { color: var(--lumix); }
-.card--featured .card-media img { object-position: top; }
+.card--featured .card-media img { object-position: center; }
 
 /* ---- Load More ---- */
 .load-more-wrap {
